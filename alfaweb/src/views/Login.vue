@@ -27,10 +27,10 @@
         </v-container>
       </v-form>
     </v-col>
-    <v-snackbar color="green" top centered v-model="snackbarSuccess">
+    <v-snackbar color="green" location="top" v-model="snackbarSuccess">
       Inicio de sesión correcto
     </v-snackbar>
-    <v-snackbar color="red" top centered v-model="snackbarFailed">
+    <v-snackbar color="red" location="top" v-model="snackbarFailed">
       Usuario o contraseña no validos <v-icon> mdi-emoticon-sad </v-icon>
     </v-snackbar>
   </div>
